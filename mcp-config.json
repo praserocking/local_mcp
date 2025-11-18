@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "local-mcp": {
+      "command": "node",
+      "args": ["/Users/shenbagp/automation/local_mcp/dist/index.js"],
+      "env": {}
+    }
+  }
+}
